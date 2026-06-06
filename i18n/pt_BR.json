@@ -1,0 +1,138 @@
+{
+    "elsa_app": {
+        "title": "O melhor aplicativo de inglês do mundo",
+        "subtext": "Mais de 10 milhões de alunos e profissionais de mais de 130 países escolheram a premiada tecnologia de reconhecimento de fala através de IA do ELSA",
+        "screens": {
+            "welcome": {
+                "button_get_started": "Começar"
+            },
+            "signup": {
+                "title": "Inscreva-se para iniciar sua jornada de aprendizagem de inglês com o ELSA Speak",
+                "input_placeholder": "Digite seu e-mail",
+                "button_signup": "Inscreva-se para obter uma conta grátis"
+            },
+            "slider_text_1": "A melhor IA para avaliação de pronúncia e fluência em inglês",
+            "slider_text_2": "O ELSA tem a confiança de gigantes da indústria e instituições de educação.",
+            "slider_text_3": "Comprovadamente, o ELSA é capaz de maximizar sua habilidades de comunicação.",
+            "native_languge": {
+                "question": "Qual é sua língua nativa?",
+                "description": "A ELSA se adapta à sua língua materna para fornecer feedback preciso",
+                "arabic": "Árabe",
+                "bengali": "Bengali",
+                "chinese": "Chinês",
+                "czech": "Tcheco",
+                "dutch": "Holandês",
+                "french": "Francês",
+                "german": "Alemão",
+                "hindi": "Hindi",
+                "hungarian": "Húngaro",
+                "indonesian": "Indonésio",
+                "italian": "Italiano",
+                "japanese": "Japonês",
+                "korean": "Coreano",
+                "malay": "Malaio",
+                "norwegian": "Norueguês",
+                "polish": "Polonês",
+                "brazil": "Português (Brasil)",
+                "portugal": "Português (Portugal)",
+                "punjabi": "Punjabi",
+                "romanian": "Romeno",
+                "russian": "Russo",
+                "spanish": "Espanhol",
+                "swedish": "Sueco",
+                "tamil": "Tâmil",
+                "telugu": "Télugo",
+                "thai": "Tailandês",
+                "turkish": "Turco",
+                "ukrainian": "Ucraniano",
+                "vietnamese": "Vietnamita",
+                "other": "Outros"
+            },
+            "learning_purpose": {
+                "question": "Porque está praticando Inglês?",
+                "description": "Isso nos ajudará a ajustar nossos tópicos para corresponder aos seus interesses.",
+                "travel": "Viajar",
+                "job_opportunities": "Oportunidades de Emprego",
+                "education": "Educação",
+                "live_and_work_abroad": "Viver e Trabalhar no Exterior",
+                "culture_and_entertainment": "Cultura e Entretenimento",
+                "other": "Outros"
+            },
+            "self_proficiency": {
+                "question": "Qual é seu nível de Inglês?",
+                "description": "Isso nos ajudará a ajustar nossas lições para corresponder às suas competências.",
+                "beginner": "Iniciante",
+                "intermediate": "Intermédio",
+                "advanced": "Avançado"
+            },
+            "learning_commitment": {
+                "question": "Qual é seu objetivo de treino?",
+                "description": "Isso nos ajudará a mantê-lo no caminho certo para alcançar seus objetivos.",
+                "casual_practice": "Treino casual",
+                "medium_practice": "Treino médio",
+                "serious_practice": "Prática séria",
+                "10_minutes_day": "10 minutos\/dia",
+                "15_minutes_day": "15 minutos\/dia",
+                "20_minutes_day": "20 minutos\/dia",
+                "note": "* Você pode atualizar essa configuração no aplicativo a qualquer momento."
+            },
+            "benefits": {
+                "title": "Teste grátis de 7 dias do ELSA Pro",
+                "access_to_5_400_lessons": "Acesso a mais de 5.400 aulas",
+                "customized_daily_coaching": "Coaching diário personalizado",
+                "ad_free_experience": "Experiência sem anúncios",
+                "detailed_analysis": "Análise detalhada de sua fala e pronúncia",
+                "learning_progress_tracking": "Acompanhamento do progresso da aprendizagem",
+                "cancel_anytime": "Sem compromisso. Cancele a qualquer momento.",
+                "free_7_days": "Experimente 7 dias GRÁTIS e inscreva-se",
+                "button_continue": "Continuar para inscrição",
+                "month": "Mês",
+                "quarter": "Trimestre",
+                "year": "Cinco",
+                "most_popular": "Mais Popular"
+            },
+            "signup_login": {
+                "already_have_an_account": "Já tem uma conta?",
+                "dont_have_an_account": "Não tem uma conta?",
+                "agrement": "Ao criar uma conta, você concorda com nossa",
+                "terms_of_use": "Termos de uso",
+                "privacy_policy": "Política de Privacidade.",
+                "and": "e",
+                "description": "Você usará este endereço de e-mail e senha para entrar no aplicativo ELSA Speak.",
+                "create_your_free_account": "Crie sua conta grátis",
+                "login_to_your_account": "Entre em sua conta",
+                "text_login": "Entrar",
+                "text_signup": "Cadastre-se",
+                "or": "Ou",
+                "sign_up_with_facebook": "Cadastrar-se com Facebook",
+                "sign_in_with_facebook": "Entrar com o Facebook",
+                "login_fb_failed": "O usuário cancelou o login ou não autorizou totalmente."
+            }
+        },
+        "form": {
+            "signup": {
+                "name_placeholder": "Seu nome",
+                "your_email_placeholder": "Seu e-mail",
+                "password_placeholder": "Sua senha",
+                "confirmed_pw_placeholder": "Confirme sua senha",
+                "required": "Este campo é obrigatório.",
+                "enter_email": "Insira um e-mail válido.",
+                "password_validation": "A senha deve conter pelo menos 8 caracteres, pelo menos um caractere maiúsculo e pelo menos um número ou um caractere especial @!\"#$%&\\'()*+,-.\/:;<=>?",
+                "repassword_validation": "Insira o mesmo valor novamente.",
+                "button_create_account": "Criar minha conta grátis"
+            },
+            "login": {
+                "email_placeholder": "Seu e-mail",
+                "password_placeholder": "Sua senha",
+                "enter_email": "Insira um e-mail válido.",
+                "required": "Este campo é obrigatório.",
+                "button_login": "Entrar"
+            }
+        },
+        "menu": {
+            "home": "Início",
+            "faqs": "Perguntas frequentes",
+            "login": "Entrar"
+        }
+    }
+}

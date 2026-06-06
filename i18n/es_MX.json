@@ -1,0 +1,138 @@
+{
+    "elsa_app": {
+        "title": "La mejor aplicación del mundo para hablar inglés",
+        "subtext": "Más de 10 millones de estudiantes y profesionales de más de 130 países han elegido la premiada tecnología de reconocimiento de voz de IA de ELSA",
+        "screens": {
+            "welcome": {
+                "button_get_started": "Comenzar"
+            },
+            "signup": {
+                "title": "Inscríbete para comenzar tu viaje de aprendizaje de inglés con ELSA Speak",
+                "input_placeholder": "Introduce tu correo electrónico",
+                "button_signup": "Regístrate para obtener una cuenta gratuita"
+            },
+            "slider_text_1": "La mejor inteligencia artificial de su clase para la pronunciación del inglés y la evaluación de la fluidez.",
+            "slider_text_2": "ELSA cuenta con la confianza de gigantes de la industria y de instituciones educativas.",
+            "slider_text_3": "Está comprobado que ELSA mejora tus habilidades comunicativas en inglés.",
+            "native_languge": {
+                "question": "¿Cuál es tu idioma nativo?",
+                "description": "ELSA se adapta a tu lengua materna para proporcionar una retroalimentación precisa.",
+                "arabic": "Árabe",
+                "bengali": "Bengali",
+                "chinese": "Mandarín",
+                "czech": "Checo",
+                "dutch": "Holandés",
+                "french": "French",
+                "german": "Alemán",
+                "hindi": "Hindi",
+                "hungarian": "Húngaro",
+                "indonesian": "Indonesio",
+                "italian": "Italian",
+                "japanese": "Japonés",
+                "korean": "Coreano",
+                "malay": "Malayo",
+                "norwegian": "Norwegian",
+                "polish": "Polaco",
+                "brazil": "Portuguese (Brazil)",
+                "portugal": "Portugués (Portugal)",
+                "punjabi": "Panyabí",
+                "romanian": "Rumano",
+                "russian": "Ruso",
+                "spanish": "Spanish",
+                "swedish": "Sueco",
+                "tamil": "Tamil",
+                "telugu": "Telugu",
+                "thai": "Tailandés",
+                "turkish": "Turco",
+                "ukrainian": "Ucraniano",
+                "vietnamese": "Vietnamita",
+                "other": "Otro"
+            },
+            "learning_purpose": {
+                "question": "¿Por qué estás practicando el inglés?",
+                "description": "Esto nos ayudará a ajustar nuestros temas a tus intereses.",
+                "travel": "Viaje",
+                "job_opportunities": "Oportunidades de Trabajo",
+                "education": "Educación",
+                "live_and_work_abroad": "Vivir y trabajar en el extranjero",
+                "culture_and_entertainment": "Cultura y Entretenimiento",
+                "other": "Otro"
+            },
+            "self_proficiency": {
+                "question": "¿Cuál es tu nivel de Inglés?",
+                "description": "Esto nos ayudará a ajustar nuestras lecciones a tus habilidades.",
+                "beginner": "Principiante",
+                "intermediate": "Intermedio",
+                "advanced": "Avanzado"
+            },
+            "learning_commitment": {
+                "question": "¿Cuál es tu objetivo de practicar?",
+                "description": "Esto nos ayudará a mantenerte en el camino para alcanzar tus objetivos.",
+                "casual_practice": "Práctica casual",
+                "medium_practice": "Práctica media",
+                "serious_practice": "Práctica media",
+                "10_minutes_day": "10 minutos\/día",
+                "15_minutes_day": "15 minutos\/día",
+                "20_minutes_day": "20 minutos\/día",
+                "note": "* Puedes actualizar esta configuración en la aplicación en cualquier momento."
+            },
+            "benefits": {
+                "title": "Prueba gratuita de 7 días de ELSA Pro",
+                "access_to_5_400_lessons": "Acceso a más de 5.400 lecciones",
+                "customized_daily_coaching": "Entrenamiento diario personalizado",
+                "ad_free_experience": "Experiencia sin anuncios",
+                "detailed_analysis": "Análisis detallado de tu habla y pronunciación",
+                "learning_progress_tracking": "Seguimiento del progreso del aprendizaje",
+                "cancel_anytime": "Sin compromiso, cancela cuando quieras.",
+                "free_7_days": "Prueba 7 días gratis y suscríbete",
+                "button_continue": "Continuar registrándote",
+                "month": "Mes",
+                "year": "Año",
+                "quarter": "Cuarto",
+                "most_popular": "Más populares"
+            },
+            "signup_login": {
+                "already_have_an_account": "¿Ya tienes una cuenta?",
+                "dont_have_an_account": "¿No tienes una cuenta?",
+                "agrement": "Al crear una cuenta, usted acepta ",
+                "terms_of_use": "las condiciones de uso",
+                "privacy_policy": "política de privacidad.",
+                "and": "y",
+                "description": "Utilizarás este de correo electrónico y la contraseña para iniciar sesión en la aplicación ELSA Speak.",
+                "create_your_free_account": "Crear cuenta gratuita",
+                "login_to_your_account": "Inicia sesión en tu cuenta",
+                "text_login": "Inicio de sesión",
+                "text_signup": "Registrarse",
+                "or": "O",
+                "sign_up_with_facebook": "Registrarse con Facebook",
+                "sign_in_with_facebook": "Iniciar sesión con Facebook",
+                "login_fb_failed": "El usuario ha cancelado el inicio de sesión o no se ha autorizado completamente."
+            }
+        },
+        "form": {
+            "signup": {
+                "name_placeholder": "Tu nombre",
+                "your_email_placeholder": "Tu correo electrónico",
+                "password_placeholder": "Tu contraseña",
+                "confirmed_pw_placeholder": "Confirmar la contraseña",
+                "required": "Este campo es obligatorio.",
+                "enter_email": "Por favor, introduce un correo electrónico válido.",
+                "password_validation": "La contraseña debe contener al menos 8 caracteres, al menos un carácter en mayúscula y al menos un número o un carácter especial @!\"#$%&'()*+,-.\/:;<=>?<\/=>",
+                "repassword_validation": "Por favor, ingresa de nuevo el mismo valor",
+                "button_create_account": "Crear cuenta gratuita"
+            },
+            "login": {
+                "email_placeholder": "Tu correo electrónico",
+                "password_placeholder": "Tu contraseña",
+                "enter_email": "Introduce un correo electrónico válido.",
+                "required": "Este campo es obligatorio.",
+                "button_login": "Inicio de sesión"
+            }
+        },
+        "menu": {
+            "home": "Página de inicio",
+            "faqs": "Preguntas frecuentes",
+            "login": "Inicio de sesión"
+        }
+    }
+}

@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: 'SF Pro Display', system-ui, sans-serif;
+  font-size: 16px;
+  color: var(--text-color);
+}
+
+:root {
+  --text-color: #1a1e25;
+  --color-gray-light: #cccccc;
+  --light-blue-pastel: #cfdcf5;
+  --color-red: red;
+  --primary-blue: #3a7df6;
+  --gray-700: #475569;
+}
+
+*,
+::after,
+::before {
+  box-sizing: border-box;
+}
+
+input,
+textarea,
+button,
+select,
+div,
+a,
+li,
+ul {
+  -webkit-tap-highlight-color: transparent;
+}

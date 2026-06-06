@@ -1,0 +1,9 @@
+.vscode/
+.nuxt/
+_nuxt/
+node_modules/
+public/
+yarn.lock
+README.md
+package-lock.json
+.gitlab-ci.yml

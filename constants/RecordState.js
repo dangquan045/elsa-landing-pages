@@ -1,0 +1,6 @@
+export const RECORD_STATE_NORMAL = 'normal'
+export const RECORD_STATE_RECORDING = 'recording'
+export const RECORD_STATE_DISABLED = 'disabled'
+export const RECORD_STATE_LOADING = 'loading'
+export const RECORD_STATE_REDO = 'redo'
+export const RECORD_STATE_TRY_AGAIN = 'try_again'

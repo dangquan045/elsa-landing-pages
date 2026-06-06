@@ -1,0 +1,137 @@
+{
+  "elsa_app": {
+    "title": "世界一の実績を誇る英会話アプリ",
+    "subtext": "2,500万人以上のグローバルユーザーに愛用されています",
+    "screens": {
+      "welcome": {
+        "button_get_started": "始める"
+      },
+      "signup": {
+        "title": "新しい学びを始めましょう",
+        "input_placeholder": "メールアドレスを入力",
+        "button_signup": "アカウント登録にすすむ"
+      },
+      "slider_text_1": "英語の発音と流暢さの評価で業界最高水準のAI。",
+      "slider_text_2": "ELSAは、さまざまな業界の大企業や教育機関から信頼されています.",
+      "slider_text_3": "ELSAはあなたの英語コミュニケーションスキルを向上させることが証明されています。",
+      "native_languge": {
+        "question": "あなたの母国語は何ですか？",
+        "description": "ELSA はあなたの母国語に合わせて適切なフィードバックを提供します。",
+        "arabic": "Arabic",
+        "bengali": "Bengali",
+        "chinese": "Chinese",
+        "czech": "Czech",
+        "dutch": "Dutch",
+        "french": "French",
+        "german": "German",
+        "hindi": "Hindi",
+        "hungarian": "Hungarian",
+        "indonesian": "Indonesian",
+        "italian": "イタリア語",
+        "japanese": "日本語",
+        "korean": "Korean",
+        "malay": "Malay",
+        "norwegian": "Norwegian",
+        "polish": "Polish",
+        "brazil": "Portuguese (Brazil)",
+        "portugal": "Portuguese (Portugal)",
+        "punjabi": "パンジャブ語",
+        "romanian": "ルーマニア語",
+        "russian": "ロシア語",
+        "spanish": "スペイン語",
+        "swedish": "スウェーデン語",
+        "tamil": "タミル語",
+        "telugu": "テルグ語",
+        "thai": "タイ語",
+        "turkish": "トルコ語",
+        "ukrainian": "ウクライナ語",
+        "vietnamese": "ベトナム語",
+        "other": "その他"
+      },
+      "learning_purpose": {
+        "question": "学習目標は何ですか",
+        "description": "トピックがあなたの興味にマッチするのに役立ちます",
+        "travel": "海外旅行",
+        "job_opportunities": "就活・転職・キャリアアップ",
+        "education": "教育",
+        "live_and_work_abroad": "海外生活・海外勤務",
+        "culture_and_entertainment": "カルチャー・エンタメ",
+        "other": "その他"
+      },
+      "self_proficiency": {
+        "question": "英語スピーキング力の自己評価の上、英会話レベルを選んでください",
+        "description": "ELSAのレッスンが、あなたの能力にマッチするのに役立ちます。",
+        "beginner": "初心者",
+        "intermediate": "中級者",
+        "advanced": "上級者"
+      },
+      "learning_commitment": {
+        "question": "1日当たりどれくらいの時間、勉強をしますか",
+        "description": "設定した目標が続けられるように最適化します",
+        "casual_practice": "カジュアルに学ぶ",
+        "medium_practice": "適度に学ぶ",
+        "serious_practice": "真剣に学ぶ",
+        "10_minutes_day": "1日に10分",
+        "15_minutes_day": "1日に15分",
+        "20_minutes_day": "1日に20分",
+        "note": "※ この設定は、アプリ上の設定画面でいつでも変更できます"
+      },
+      "benefits": {
+        "title": "ELSA PROアカウント7日間の無料トライアル",
+        "access_to_5_400_lessons": "5000レッスン以上",
+        "customized_daily_coaching": "AIパーソナルトレーニング",
+        "ad_free_experience": "広告なしで学習",
+        "learning_progress_tracking": "学習計画サポートの学習進捗管理表",
+        "cancel_anytime": "いつでも解約可能",
+        "free_7_days": "７日間無料トライアルに加入",
+        "button_continue": "アカウント登録にすすむ",
+        "month": "月",
+        "year": "年",
+        "quarter": "四半期",
+        "most_popular": "大人気"
+      },
+      "signup_login": {
+        "already_have_an_account": "既にアカウントをお持ちの方",
+        "dont_have_an_account": "初めてアプリをご利用の方",
+        "agrement": "「アカウント登録」をクリックすることで、利用規約・プライバシーポリシー（個人情報保護方針）に同意するものとします。",
+        "terms_of_use": "「利用規約」を確認（外部リンク）",
+        "privacy_policy": "「プライバシーポリシー」を確認（外部リンク）",
+        "and": " ",
+        "description": "ご登録のメールアドレスとパスワードは、iOS・Androidアプリのログイン画面からログインいただけます",
+        "create_your_free_account": "無料でアカウントを作成",
+        "login_to_your_account": "アカウントにログイン",
+        "text_login": "ログイン",
+        "text_signup": "新規登録",
+        "or": "もしくは",
+        "sign_up_with_facebook": "Facebookでログイン",
+        "sign_in_with_facebook": "Facebookでログイン",
+        "login_fb_failed": "認証処理に失敗しました"
+      }
+    },
+    "form": {
+      "signup": {
+        "name_placeholder": "お名前（名・性）",
+        "your_email_placeholder": "メールアドレス",
+        "password_placeholder": "パスワード",
+        "confirmed_pw_placeholder": "パスワード（再入力）",
+        "required": "※ 必須項目",
+        "enter_email": "正しいメールアドレスを入力してください",
+        "password_validation": "パスワードには、半角の大文字・小文字・数字・記号それぞれを最低1文字ずつ含む必要があります。パスワードの長さは、8文字以上からです。",
+        "repassword_validation": "同じパスワードを 2 回入力してください",
+        "button_create_account": "新規登録"
+      },
+      "login": {
+        "email_placeholder": "メールアドレス",
+        "password_placeholder": "パスワード",
+        "enter_email": "正しいメールアドレスを入力してください",
+        "required": "※ 必須項目",
+        "button_login": "ログイン"
+      }
+    },
+    "menu": {
+      "home": "トップページ",
+      "faqs": "よくある質問",
+      "login": "ログイン"
+    }
+  }
+}

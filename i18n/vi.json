@@ -1,0 +1,367 @@
+{
+    "elsa_app": {
+      "title": "The world’s best English speaking app",
+      "subtext": "Over 10 million students & working professionals from 130+ countries have chosen ELSA’s award-winning AI speech recognition technology",
+      "screens": {
+        "welcome": {
+          "button_get_started": "Get Started"
+        },
+        "signup": {
+          "title": "Sign up to start your English learning journey with ELSA Speak",
+          "input_placeholder": "Enter your email",
+          "button_signup": "Sign Up for a Free Account"
+        },
+        "slider_text_1": "Best-in-class AI for English pronunciation and fluency assessment",
+        "slider_text_2": "ELSA is trusted by industry giants and education institutions",
+        "slider_text_3": "Proven to boost your English communication skills",
+        "native_languge": {
+          "question": "What’s your native language?",
+          "description": "ELSA adapts to your mother tongue to provide accurate feedback.",
+          "arabic": "Arabic",
+          "bengali": "Bengali",
+          "chinese": "Chinese",
+          "czech": "Czech",
+          "dutch": "Dutch",
+          "french": "French",
+          "german": "German",
+          "hindi": "Hindi",
+          "hungarian": "Hungarian",
+          "indonesian": "Indonesian",
+          "italian": "Italian",
+          "japanese": "Japanese",
+          "korean": "Korean",
+          "malay": "Malay",
+          "norwegian": "Norwegian",
+          "polish": "Polish",
+          "brazil": "Portuguese (Brazil)",
+          "portugal": "Portuguese (Portugal)",
+          "punjabi": "Punjabi",
+          "romanian": "Romanian",
+          "russian": "Russian",
+          "spanish": "Spanish",
+          "swedish": "Swedish",
+          "tamil": "Tamil",
+          "telugu": "Telugu",
+          "thai": "Thai",
+          "turkish": "Turkish",
+          "ukrainian": "Ukrainian",
+          "vietnamese": "Vietnamese",
+          "other": "Other"
+        },
+        "learning_purpose": {
+          "question": "Why are you practicing English?",
+          "description": "This will help us adjust our topics to match your interests.",
+          "travel": "Travel",
+          "job_opportunities": "Job Opportunities",
+          "education": "Education",
+          "live_and_work_abroad": "Live & Work Abroad",
+          "culture_and_entertainment": "Culture & Entertainment",
+          "other": "Other"
+        },
+        "self_proficiency": {
+          "question": "What’s your English level?",
+          "description": "This will help us adjust our lessons to match your abilities.",
+          "beginner": "Beginner",
+          "intermediate": "Intermediate",
+          "advanced": "Advanced"
+        },
+        "learning_commitment": {
+          "question": "What’s your practice goal?",
+          "description": "This will help us keep you on track to reach your goals.",
+          "casual_practice": "Casual practice",
+          "medium_practice": "Medium practice",
+          "serious_practice": "Serious practice",
+          "10_minutes_day": "10 minutes / day",
+          "15_minutes_day": "15 minutes / day",
+          "20_minutes_day": "20 minutes / day",
+          "note": "* You can update this setting in the app at any time."
+        },
+        "benefits": {
+          "title": "ELSA Pro 7-Day Free Trial",
+          "access_to_5_400_lessons": "Access to 5,400+ Lessons",
+          "customized_daily_coaching": "Customized Daily Coaching",
+          "ad_free_experience": "Ad-Free Experience",
+          "detailed_analysis": "Detailed Analysis of Your Speaking & Pronounciation",
+          "learning_progress_tracking": "Learning Progress Tracking",
+          "cancel_anytime": "No commitment, cancel anytime.",
+          "free_7_days": "Try 7 Days FREE and Subscribe",
+          "button_continue": "Continue to Sign Up",
+          "month": "Month",
+          "year": "Year",
+          "quarter": "Quater",
+          "most_popular": "Most popular"
+        },
+        "signup_login": {
+          "already_have_an_account": "Already have an account?",
+          "dont_have_an_account": "Don't have an account?",
+          "agrement": "By creating an account, you agree to ELSA’s",
+          "terms_of_use": "Terms Of Use",
+          "privacy_policy": "Privacy Policy.",
+          "and": "and",
+          "description": "You’ll use this email address and password to log in to the ELSA Speak app.",
+          "create_your_free_account": "Create your free account",
+          "login_to_your_account": "Login to your account",
+          "text_login": "Login",
+          "text_signup": "Sign up",
+          "or": "OR",
+          "sign_up_with_facebook": "Sign up with Facebook",
+          "sign_in_with_facebook": "Sign in with Facebook",
+          "login_fb_failed": "User cancelled login or did not fully authorize."
+        },
+        "thank_you": {
+          "title": "Congratulations on taking the first step toward improving your English speaking skills",
+          "subtext": "You’ve successfully been granted 7-day access to ELSA Pro. Download and start practicing!",
+          "click_to_download": "CLICK TO<br/>DOWNLOAD",
+          "not_created": "Your subscription is not created successfully yet. Please try again later.",
+          "failed": "Your payment didn't go through. Please try a different payment method or try again later.",
+          "processing": "We are processing your order. Please take the time to download the app to your device."
+        }
+      },
+      "form": {
+        "signup": {
+          "name_placeholder": "Your name",
+          "your_email_placeholder": "Your email",
+          "password_placeholder": "Your password",
+          "confirmed_pw_placeholder": "Confirm your password",
+          "required": "This field is required.",
+          "enter_email": "Please enter a valid email.",
+          "password_validation": "Password must contain at least 8 characters, at least one uppercase character and at least one number or one special character @!\"#$%&\\'()*+,-./:;<=>?",
+          "repassword_validation": "Please enter the same value again.",
+          "button_create_account": "Create My Free Account"
+        },
+        "login": {
+          "email_placeholder": "Your email",
+          "password_placeholder": "Your password",
+          "enter_email": "Please enter a valid email.",
+          "required": "This field is required.",
+          "button_login": "Login"
+        }
+      },
+      "menu": {
+        "home": "Home",
+        "faqs": "FAQs",
+        "login": "Login"
+      }
+    },
+    "redeem": {
+      "sign_in": "Sign in",
+      "continue_with_facebook": "Continue with Facebook",
+      "continue_with_google": "Continue with Google",
+      "sign_up": "Sign up",
+      "login_failed": "User cancelled login or did not fully authorize.",
+      "login": {
+        "form": {
+          "label": {
+            "email": "Email Address",
+            "password": "Password"
+          },
+          "placeholder": {
+            "password": "Your password",
+            "email": "Your email"
+          },
+          "error": {
+            "required": "This field is required.",
+            "email": "Please enter a valid email.",
+            "email_validating": "The information is being validated...",
+            "email_validated": "No existing account found."
+          },
+          "remember_me": "Remember me",
+          "forget_your_password": "Forget your password?",
+          "new_to_elsa": "New to ELSA? "
+        }
+      },
+      "signup": {
+        "form": {
+          "label": {
+            "username": "Username",
+            "email": "Email Address",
+            "password": "Password",
+            "confirm_password": "Confirm your password"
+          },
+          "placeholder": {
+            "username": "Your username",
+            "password": "Your password",
+            "email": "Your email"
+          },
+          "error": {
+            "required": "This field is required.",
+            "email": "Please enter a valid email.",
+            "email_validating": "The information is being validated...",
+            "email_validated": "You are already an ELSA user. Please sign in.",
+            "repassword_validation": "Your new password and confirmed password do not match.",
+            "password_validation1": "- Must be at least 8 characters long<br/>",
+            "password_validation2": "- Must contain 1 lowercase character<br/>",
+            "password_validation3": "- Must contain 1 uppercase character<br/>",
+            "password_validation4": "- Must contain 1 number<br/>",
+            "password_validation5": "- Can not contain any part of your provided email address."
+          },
+          "already_a_member": "Already a member? "
+        }
+      },
+      "input_code": {
+        "welcome_to_elsa": "Welcome to ELSA, ",
+        "have_a_redemption_code": "Have a redemption code? Enter it below:",
+        "enter_code_here": "Enter code here,",
+        "redeem": "Redeem",
+        "skip": "Skip"
+      }
+    },
+    "profile": {
+      "next_billing": "Next billing",
+      "Billed": "Billed",
+      "Quaterly": "quaterly",
+      "Yearly": "yearly",
+      "2years": "2-years",
+      "daily": "daily",
+      "Monthly": "monthly",
+      "month": "month",
+      "continue": "Continue",
+      "elsa_pro": "ELSA Pro",
+      "elsa_premium": "ELSA Premium",
+      "elsa_free": "Free Plan",
+      "expire_date": "Expiration Date:",
+      "next_billing_date": "Next Billing Date:",
+      "Semi_Annually": "semi annually",
+      "Onetime": "one time",
+      "Unused_Monney": "Your remaining balance of {formatedMoney} will be applied towards your Premium upgrade",
+      "prolt_unused_monney": "Thanks for being a Lifetime Pro user! Your special upgrade price to Lifetime Premium is just {amount}",
+      "logout": "logout",
+      "purchases": "Purchases",
+      "account": "Account",
+      "lifetime": "Lifetime",
+      "ai_role_play_sa": "Conversation Bundle: ELSA AI & Speech Analyzer",
+      "qrcode": {
+        "title_premium": "Enjoy Premium benefits now",
+        "title_in_app": "Upgrade to Premium",
+        "button_premium": "Practice in App",
+        "button_in_app": "Complete your purchase in the app",
+        "description_premium": "Scan the QR code to open the app and start practicing now!",
+        "description_in_app": "After scanning the QR code below, you will be directed to make a payment in the app."
+      },
+      "upgrade_to_premium": "Upgrade to Premium",
+      "add_on_features": "Add-On Features",
+      "add_on_option_text": "Unlimited access for a lifetime",
+      "key_benefits": "Key Benefits",
+      "premium_benefits": "Premium Benefits",
+      "no_option_message": "Sorry, there’s no available upgrade option for you at the moment. Please come back later, or contact our CS for assistance.",
+      "upgrade": {
+        "buttonText": {
+          "upgrade_to_premium": "Upgrade to ELSA Premium",
+          "upgrade": "Upgrade",
+          "purchase": "Purchase",
+          "subscribe": "Subscribe"
+        },
+        "title": {
+          "upgrade_to_premium": "Upgrade to ELSA Premium",
+          "add_on_features": "Add-On Features",
+          "upgrade": "Upgrade"
+        },
+        "cancel":"Cancel",
+        "billed": "Billed",
+        "month": "month",
+        "choose_plan": "Choose your ELSA Premium plan",
+        "payment_method": "Select your payment method",
+        "card_holder_name": "Card Holder Name",
+        "card_number": "Card number",
+        "expiry_date": "Expiry date",
+        "payment_summary": "Payment Summary",
+        "your_subscription": "Your subscription",
+        "remaining_balance_from_current_membership": "Remaining balance from current membership",
+        "total_payment": "Total Payment",
+        "terms_of_service": "Terms of Service",
+        "summary_footer_text_1": "Your available balance of {unusedMoney} will be deducted from your total payment. This time, you will only pay {paymentTotal}. A recurring charge of {nextBilling} will automatically apply on {nextBillingDate}. You may cancel at any time before the next billing date. By clicking 'Upgrade to ELSA Premium', you agree to our {termsOfService} and authorize this recurring charge.",
+        "summary_footer_text_1_1": "A recurring charge of {nextBilling} will automatically apply on {nextBillingDate}. You may cancel at any time before the next billing date. By clicking 'Upgrade to ELSA Premium', you agree to our {termsOfService} and authorize this recurring charge.",
+        "summary_footer_text_2": "Please reach out to us at {supportEmail} before the next billing date if you'd like to cancel your subscription.",
+        "summary_footer_text_2_1": "By clicking ‘Purchase’, you agree to our {termsOfService}. Please reach out to us at {supportEmail} for any assistance.",
+        "tooltip_text": "Remaining balance is calculated using today's Pro base price {unusedMoney}/day."
+      },
+      "signup_login": {
+        "already_have_an_account": "Already have an account?",
+        "dont_have_an_account": "Don't have an account?",
+        "agrement": "By creating an account, you agree to ELSA’s",
+        "terms_of_use": "Terms Of Use",
+        "privacy_policy": "Privacy Policy.",
+        "and": "and",
+        "description": "You’ll use this email address and password to log in to the ELSA Speak app.",
+        "create_your_free_account": "Create your free account",
+        "login_to_your_account": "Login to your account",
+        "text_login": "Login",
+        "text_signup": "Sign up",
+        "or": "OR",
+        "sign_up_with_facebook": "Sign up with Facebook",
+        "sign_in_with_facebook": "Login with Facebook",
+        "sign_up_with_google": "Sign up with Google",
+        "sign_in_with_google": "Login with Google",
+        "sign_up_with_apple": "Sign up with Apple",
+        "sign_in_with_apple": "Login with Apple",
+        "login_fb_failed": "User cancelled login or did not fully authorize.",
+        "form": {
+          "signup": {
+            "name_placeholder": "Your name",
+            "your_email_placeholder": "Your email",
+            "password_placeholder": "Your password",
+            "confirmed_pw_placeholder": "Confirm your password",
+            "required": "This field is required.",
+            "enter_email": "Please enter a valid email.",
+            "password_validation": "Password must contain at least 8 characters, at least one uppercase character and at least one number or one special character @!\"#$%&\\'()*+,-./:;<=>?",
+            "repassword_validation": "Please enter the same value again.",
+            "button_create_account": "Create My Free Account"
+          },
+          "login": {
+            "email_placeholder": "Your email",
+            "password_placeholder": "Your password",
+            "enter_email": "Please enter a valid email.",
+            "required": "This field is required.",
+            "button_login": "Continue"
+          },
+          "error": {
+            "login": {
+              "status_400": "Missing account credential",
+              "status_404": "The credentials don't match any user.",
+              "status_409": "A x-session-token is already sent as header in the request.",
+              "status_441": "The email of this Facebook account is already registered. Please sign in with the email account, or use a different facebook account.",
+              "status_442": "This email address is already linked to a Facebook account. Please login via Facebook.",
+              "status_443": "This email address is already linked to a Google account. Please login via Google.",
+              "status_444": "This email address is already linked to a Apple account. Please login via Apple.",
+              "status_429": "Too Many Requests",
+              "status_451": "Device limit exceeded",
+              "status_500": "Server Error! Please try again or contact cs@elsanow.io for assistance."
+            },
+            "signup": {
+              "status_400": "Missing account credential",
+              "status_404": "Account exists but no authentication method found, please contact cs@elsanow.io for assistance",
+              "status_409": "An user with the same email is already registered. Please login with your email!",
+              "status_422": "Password must contain at least 8 characters, at least one uppercase letter and at least one number or one special character @!",
+              "status_441": "The email of this Facebook account is already registered. Please sign in with the email account, or use a different facebook account.",
+              "status_442": "This email address is already linked to a Facebook account. Please login via Facebook.",
+              "status_443": "This email address is already linked to a Google account. Please login via Google.",
+              "status_444": "This email address is already linked to a Apple account. Please login via Apple.",
+              "status_429": "Too Many Requests",
+              "status_500": "Server Error! Please try again or contact cs@elsanow.io for assistance."
+            },
+            "delete": {
+              "status_400": "To delete your account, we need you to provide the credentials. Please <span>re-login</span> and try again.",
+              "status_401": "Session expires. Please <span>re-login</span> and try again.",
+              "status_403": "The credential is invalid. You don't have permission to delete this user. Please <span>re-login</span> and try again.",
+              "status_404": "The account does not exist.",
+              "status_500": "Server Error! Please try again or contact cs@elsanow.io for assistance"
+            }
+          }
+        }
+      }
+    },
+    "promo_code": {
+      "title": "Do you have promo code? Redeem it here",
+      "description": "Apply the promotion code that you have just received from ELSA to receive the discount on your study package",
+      "label": "Promo Code",
+      "placeholder": "Enter your code",
+      "button": "Apply",
+      "error_title": "This promo code is Invalid",
+      "error_description": "Oops! The promo code entered is invalid. Please check and try again. You need to try another code for Reedem.",
+      "error_message": "Sorry, the promo code entered is invalid !",
+      "error_message_expired": "Promotion expired. Use another code and try again.",
+      "error_message_500": "Please try again later",
+      "error_button": "Try again",
+      "error_captcha": "Please check the captcha"
+    }
+  }

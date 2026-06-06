@@ -1,0 +1,175 @@
+image:
+  name: python:alpine
+
+stages:
+  - test
+  - staging
+  - production
+
+.deploy_template: &deploy_template
+  script:
+    - apk update && apk add --no-cache yarn rsync
+    - pip3 install awscli
+    - yarn install --ignore-engines && yarn run generate:${ENV}
+    - aws s3 cp --recursive ./_nuxt s3://${S3_BUCKET} --acl public-read
+    # TODO: deploy separately pages (multiple nuxt config files) -> build + cp each folder
+    # - aws cloudfront create-invalidation --distribution-id ${DISTRIBUTION_ID} --paths "/*"
+
+sast:
+  stage: test
+include:
+- template: Security/SAST.gitlab-ci.yml
+
+staging:try-elsa-ai:
+  <<: *deploy_template
+  stage: staging
+  variables:
+    ENV: stag:try-elsa-ai
+    S3_BUCKET: web-stag.elsanow.co
+    DISTRIBUTION_ID: "ETWYUB8PMKVVE"
+  when: manual
+
+staging:profile:
+  <<: *deploy_template
+  stage: staging
+  variables:
+    ENV: stag:profile
+    S3_BUCKET: web-stag.elsanow.co
+    DISTRIBUTION_ID: "ETWYUB8PMKVVE"
+  when: manual
+
+staging:creator:
+  <<: *deploy_template
+  stage: staging
+  variables:
+    ENV: stag:creator
+    S3_BUCKET: web-stag.elsanow.co
+    DISTRIBUTION_ID: "ETWYUB8PMKVVE"
+  when: manual
+
+
+staging:redeem-promo-code:
+  <<: *deploy_template
+  stage: staging
+  variables:
+    ENV: stag:redeem-promo-code
+    S3_BUCKET: web-stag.elsanow.co
+    DISTRIBUTION_ID: "ETWYUB8PMKVVE"
+  when: manual
+
+staging:elsa-api:
+  <<: *deploy_template
+  stage: staging
+  variables:
+    ENV: stag:elsa-api
+    S3_BUCKET: web-stag.elsanow.co
+    DISTRIBUTION_ID: "ETWYUB8PMKVVE"
+  when: manual
+
+# staging_one_page:
+#   <<: *deploy_template
+#   stage: staging
+#   variables:
+#     ENV: stag3
+#     S3_BUCKET: web-stag.elsanow.co
+#     DISTRIBUTION_ID: "ETWYUB8PMKVVE"
+#   when: manual
+
+# staging:
+#   <<: *deploy_template
+#   stage: staging
+#   variables:
+#     ENV: stag2
+#     S3_BUCKET: web-stag.elsanow.co
+#     DISTRIBUTION_ID: "ETWYUB8PMKVVE"
+#   when: manual
+  # rules:
+  #   - if: $CI_COMMIT_BRANCH == "staging"
+  #     allow_failure: false
+
+
+production:try-elsa-ai:
+  <<: *deploy_template
+  stage: production
+  variables:
+    ENV: prod:try-elsa-ai
+    S3_BUCKET: elsaspeak.com
+    DISTRIBUTION_ID: "E2Q3MFBEKPYOUA"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "master" || $CI_COMMIT_TAG =~ /^releases\/.*$/'
+      when: manual
+      allow_failure: false
+
+production:profile:
+  <<: *deploy_template
+  stage: production
+  variables:
+    ENV: prod:profile
+    S3_BUCKET: elsaspeak.com
+    DISTRIBUTION_ID: "E2Q3MFBEKPYOUA"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "master" || $CI_COMMIT_TAG =~ /^releases\/.*$/'
+      when: manual
+      allow_failure: false
+
+production:creator:
+  <<: *deploy_template
+  stage: production
+  variables:
+    ENV: prod:creator
+    S3_BUCKET: elsaspeak.com
+    DISTRIBUTION_ID: "E2Q3MFBEKPYOUA"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "master" || $CI_COMMIT_TAG =~ /^releases\/.*$/'
+      when: manual
+      allow_failure: false
+
+
+production:redeem-promo-code:
+  <<: *deploy_template
+  stage: production
+  variables:
+    ENV: prod:redeem-promo-code
+    S3_BUCKET: elsaspeak.com
+    DISTRIBUTION_ID: "E2Q3MFBEKPYOUA"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "master" || $CI_COMMIT_TAG =~ /^releases\/.*$/'
+      when: manual
+      allow_failure: false
+
+
+production:elsa-api:
+  <<: *deploy_template
+  stage: production
+  variables:
+    ENV: prod:elsa-api
+    S3_BUCKET: elsaspeak.com
+    DISTRIBUTION_ID: "E2Q3MFBEKPYOUA"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "master" || $CI_COMMIT_TAG =~ /^releases\/.*$/'
+      when: manual
+      allow_failure: false
+
+# production_one_page:
+#   <<: *deploy_template
+#   stage: production
+#   variables:
+#     ENV: prod3
+#     S3_BUCKET: elsaspeak.com
+#     DISTRIBUTION_ID: "E2Q3MFBEKPYOUA"
+#   rules:
+#     - if: '$CI_COMMIT_BRANCH == "master" || $CI_COMMIT_TAG =~ /^releases\/.*$/'
+#       when: manual
+#       allow_failure: false
+
+# production:
+#   <<: *deploy_template
+#   stage: production
+#   variables:
+#     ENV: prod2
+#     S3_BUCKET: elsaspeak.com
+#     DISTRIBUTION_ID: "E2Q3MFBEKPYOUA"
+#   rules:
+#     - if: '$CI_COMMIT_BRANCH == "master" || $CI_COMMIT_TAG =~ /^releases\/.*$/'
+#       when: manual
+#       allow_failure: false

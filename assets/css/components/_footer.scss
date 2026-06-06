@@ -1,0 +1,173 @@
+.ant-layout-footer {
+	height: auto;
+	width: 100%;
+	padding: 5vw 10.5vw;
+	background: #121131;
+	z-index: 9;
+
+	.ps-container {
+		display: grid;
+		grid-template-columns: auto auto;
+		grid-template-rows: 1fr;
+
+		.footer__menu {
+			font-family: 'SF Pro Display';
+			ul {
+				list-style: none;
+				padding: 0;
+
+				li {
+					color: #fff;
+					font-size: 0.9vw;
+					line-height: 1.4vw;
+					margin-bottom: 0.82vw;
+
+					a {
+						color: #FFFFFF;
+					}
+				}
+
+				li.title {
+					font-size: 0.9vw;
+    				line-height: 1.4vw;
+    				color: #fff;
+    				font-weight: 600;
+					letter-spacing: 0.03em;
+					text-transform: uppercase;
+					margin-bottom: 1.65vw;
+				}
+			}
+		}
+		
+		.ps-footer__logo {
+			
+			.logo {
+				margin-bottom: 0.82vw;
+			}
+
+			.contact-info {
+				margin-bottom: 1.65vw;
+				font-family: 'SF Pro Display';
+				p {
+					font-size: 0.9vw;
+					line-height: 1.4vw;
+					color: #FFFFFF;
+					margin-bottom: 0.6vw;
+
+					a {
+						font-size: 0.9vw;
+						line-height: 1.4vw;
+						color: #FFFFFF;
+					}
+
+					i {
+						margin-right: 0.75vw;
+					}
+				}
+			}
+		}
+
+		.ps-footer__copyright {
+			position: relative;
+    		top: -38px;
+			font-family: 'SF Pro Display';
+			.copy-right {
+				margin-bottom: 12px;
+				font-size: 0.9vw;
+				color: rgba($color: #fff, $alpha: 0.5);
+			}
+
+			.social-icon {
+				width: 28%;
+				display: grid;
+				grid-template-columns: repeat(4, 1fr);
+
+				i {
+					font-size: 1.2vw;
+					color: rgba($color: #fff, $alpha: 0.5);
+				}
+			}
+		}
+	}
+
+}
+
+@media only screen and (max-width: 767px) {
+	.ant-layout-footer {
+		padding: 4.44vw;
+	
+		.ps-container {
+
+			.footer__menu {
+
+				ul {
+	
+					li {
+						font-size: 3.88vw !important;
+						line-height: 6.11vw !important;
+						margin-bottom: 2.22vw !important;
+	
+						a {
+
+						}
+					}
+	
+					li.title {
+						font-size: 3.88vw !important;
+						line-height: 6.11vw !important;
+						margin-bottom: 4.44vw !important;
+					}
+				}
+			}
+
+			.ps-footer__logo {
+			
+				.logo {
+					margin-bottom: 4.5vw;
+				}
+	
+				.contact-info {
+					margin-bottom: 1.65vw;
+	
+					p {
+						font-size: 3.88vw !important;
+						line-height: 6.11vw !important;
+						margin-bottom: 2.22vw !important;
+	
+						a {
+							font-size: 3.88vw !important;
+							line-height: 6.11vw !important;
+						}
+	
+						i {
+							margin-right: 2.22vw;
+						}
+					}
+				}
+			}
+
+			.ps-footer__copyright {
+				top:0 !important;
+
+				.copy-right {
+					font-size: 3.88vw !important;
+					line-height: 6.11vw !important;
+					text-align: center;
+				}
+
+				.social-icon {
+					padding: 0 13.88vw;
+					width:100% !important;
+
+					a {
+						text-align: center;
+					}
+
+					i {
+						font-size: 6.66vw;
+					}
+				}
+			}
+		}
+	}	
+}

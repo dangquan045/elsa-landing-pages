@@ -1,0 +1,88 @@
+.ant-layout-header {
+  height: 6.5vw;
+  padding: 0 12vw;
+  line-height: 6.5vw;
+  background: rgba(0, 14, 66, 0.95);
+}
+
+.menu {
+  font-size: 1.1vw;
+  color: #ffffff;
+  text-align: center;
+  cursor: pointer;
+  font-family: 'SF Pro Display';
+}
+
+.request-a-demo {
+  background: linear-gradient(180deg, #29f4ff -46.11%, #5257ff 151.97%);
+  border-radius: 9vw;
+  width: 169px;
+  height: 36px;
+  font-weight: 700;
+  line-height: 1.65vw;
+  border: none;
+  font-family: 'SF Pro Display';
+  font-size: 16px;
+  color: #fff;
+  &:hover {
+    background: linear-gradient(270deg, #29f4ff -46.11%, #5257ff 151.97%);
+    box-shadow: 1px 1px 1px 1px #5257ff;
+  }
+}
+
+.logo {
+  height: 2.91vw;
+}
+
+.mobile {
+  display: none;
+}
+
+@media only screen and (max-width: 1366px) {
+}
+
+@media only screen and (max-width: 1024px) {
+}
+
+@media only screen and (max-width: 768px) {
+  .ant-layout-header {
+    height: 22.22vw;
+    padding: 0 4.44vw;
+    line-height: 6.89vw;
+    z-index: 99;
+    padding: 6.66vw 4.44vw;
+  }
+
+  .toggle-menu {
+    position: absolute;
+    width: 100vw;
+    background-color: white;
+    right: -4.56vw;
+    top: 12vw;
+    padding: 2vw;
+  }
+
+  .toggle {
+    float: right;
+  }
+
+  .logo {
+    height: 8.88vw;
+  }
+
+  .desktop {
+    display: none;
+  }
+
+  .mobile {
+    display: block !important;
+  }
+
+  .menu {
+    font-size: 5vw;
+    color: #000000;
+    text-align: center;
+    cursor: pointer;
+    font-family: 'SF Pro Display';
+  }
+}

@@ -1,0 +1,18 @@
+<svg width="32" height="33" viewBox="0 0 32 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="16" cy="16.5" r="16" fill="#403C89"/>
+<path d="M16.0001 31.8119C24.499 31.8119 31.3888 24.9221 31.3888 16.4231C31.3888 7.92419 24.499 1.03442 16.0001 1.03442C7.5011 1.03442 0.611328 7.92419 0.611328 16.4231C0.611328 24.9221 7.5011 31.8119 16.0001 31.8119Z" fill="#322874" stroke="#FCFCFC" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M23.3847 8.86992L15.7539 16.4227V5.91565C19.077 5.91565 21.2924 6.77719 23.3847 8.86992Z" fill="url(#paint0_linear_214_3636)"/>
+<path d="M16 16.4238L23.3738 9.05005" stroke="#EC9718" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M26.259 16.425H24.3354" stroke="#FCFCFC" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M23.2542 23.6752L21.8936 22.3146" stroke="#FCFCFC" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M16 26.6841V24.7605" stroke="#FCFCFC" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M8.74561 23.6752L10.1062 22.3146" stroke="#FCFCFC" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M5.74072 16.425H7.66431" stroke="#FCFCFC" stroke-miterlimit="10" stroke-linecap="square"/>
+<path d="M8.74561 9.17078L10.1062 10.5314" stroke="#FCFCFC" stroke-miterlimit="10" stroke-linecap="square"/>
+<defs>
+<linearGradient id="paint0_linear_214_3636" x1="20.9231" y1="4.43873" x2="15.7539" y2="17.1156" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EC9718"/>
+<stop offset="1" stop-color="#EC9718" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>
